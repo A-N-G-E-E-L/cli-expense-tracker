@@ -1,0 +1,21 @@
+# Entorno virtual
+venv/
+ENV/
+
+# Archivos de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Archivos de datos (NO subir gastos personales a GitHub)
+*.csv
+*.json
+!expenses_template.csv
+
+# Archivos de entorno
+.env
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db

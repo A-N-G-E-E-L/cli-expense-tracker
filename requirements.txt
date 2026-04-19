@@ -1,0 +1,2 @@
+# Sin dependencias externas por ahora
+# Usaremos librerías estándar de Python: csv, json, datetime
